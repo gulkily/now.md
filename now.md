@@ -13,7 +13,7 @@ What we're working on, one line each. Updated 2026-12-02.
 ## Active
 
 - **ZenMemes / v3** — `active` · daily work; see open epics below · [zenmemes.com](https://zenmemes.com), [gulkily/v3](https://github.com/gulkily/v3), backlog at Tools → Developer → Backlog
-- **Recent readability** (v3) — `active` · mockup made (post text leads, "X replied in Thread" context line, same-thread runs grouped, no repeated opening) → next: Ilya reviews mockup, then one-shot PR · feedback items PF-20261129-B05 + PF-20261104-F69
+- **Recent readability** (v3) — `waiting` · one-shot `recent_readable_rows` built → next: Ilya merges, deploys, checks Recent on phone · [PR #530](https://github.com/gulkily/v3/pull/530), PF-20261129-B05 + PF-20261104-F69
 - **Operator cockpit** (v3) — `active` · Step 1 approved (Option B: live checks + status history); Dec 1 feedback: header pill operators-only, lit modules link to where to act → next: Step 2 · v3 cycle `operator_cockpit`
 - **Railspike** — `active` · website refresh epic; first one-number release is v8 · [rlspk/railspike](https://github.com/rlspk/railspike), `railspike-dev/…/website_refresh_checklist`, [railspike.dev](https://railspike.dev)
 - **MIT Rap Club site** — `active` · `music_queue` Step 1 approved → next: Step 2; `music_room_setup` (projector/PA sound check) planned · [mitrapclub.com](https://mitrapclub.com), v3 instance `mitrapclub`
